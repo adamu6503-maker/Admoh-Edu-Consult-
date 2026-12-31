@@ -159,38 +159,38 @@ export function RegisterPage({ onSignedIn, onBackHome, onGoSignIn }: RegisterPag
     }
   };
 
-  const labelClass = 'block text-sm font-bold text-navy-ink sm:text-base';
+  const labelClass = 'block text-[15px] font-bold text-navy-ink sm:text-[17px]';
   const inputClass =
-    'mt-1.5 block h-11 w-full rounded-xl border-2 border-slate-500 bg-white px-3.5 text-sm font-medium text-slate-950 shadow-xs placeholder:text-slate-600 transition-colors focus:border-brand-blue focus:bg-white focus:ring-2 focus:ring-brand-blue/25 focus:outline-none sm:h-12 sm:px-4 sm:text-base';
+    'mt-1.5 block h-12 w-full rounded-xl border-2 border-slate-500 bg-white px-4 text-[15px] font-medium text-slate-950 shadow-xs placeholder:text-slate-600 transition-colors focus:border-brand-blue focus:bg-white focus:ring-2 focus:ring-brand-blue/25 focus:outline-none sm:h-[52px] sm:px-4 sm:text-[17px]';
 
   return (
-    <div className="flex min-h-screen flex-col items-center justify-center bg-navy-ink px-5 py-6 sm:px-6 sm:py-10">
-      <div className="w-full max-w-[360px] rounded-2xl bg-white p-5 shadow-2xl sm:max-w-[600px] sm:rounded-3xl sm:p-8 lg:max-w-[680px]">
+    <div className="flex min-h-screen flex-col items-center justify-center bg-navy-ink px-4 py-7 sm:px-6 sm:py-10">
+      <div className="w-full max-w-[400px] rounded-3xl bg-white p-6 shadow-2xl sm:max-w-[680px] sm:p-9 lg:max-w-[780px] lg:p-10">
         <div className="flex items-center justify-between gap-3">
           <button
             type="button"
             onClick={onBackHome}
-            className="inline-flex items-center gap-1.5 rounded-xl bg-yellow-400 px-3.5 py-2 text-sm font-bold text-navy-ink shadow-xs transition-colors hover:bg-yellow-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow-500 sm:gap-2 sm:px-4 sm:text-base"
+            className="inline-flex items-center gap-2 rounded-xl bg-yellow-400 px-4 py-2 text-[15px] font-bold text-navy-ink shadow-xs transition-colors hover:bg-yellow-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow-500 sm:text-base"
           >
-            <ArrowLeft className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden="true" />
+            <ArrowLeft className="h-5 w-5" aria-hidden="true" />
             <span>Home</span>
           </button>
 
           <button
             type="button"
             onClick={onGoSignIn}
-            className="text-sm font-bold text-brand-blue transition-colors hover:text-navy-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-blue sm:text-base"
+            className="text-[15px] font-bold text-brand-blue transition-colors hover:text-navy-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-blue sm:text-base"
           >
             Sign In
           </button>
         </div>
 
-        <h1 className="mt-4 font-display text-2xl font-extrabold tracking-[-0.025em] text-navy-ink sm:mt-5 sm:text-3xl">
+        <h1 className="mt-5 font-display text-[28px] font-extrabold tracking-[-0.025em] text-navy-ink sm:text-[34px]">
           New Registration
         </h1>
 
-        <form onSubmit={handleSubmit} className="mt-5 space-y-5 sm:mt-6" noValidate>
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5">
+        <form onSubmit={handleSubmit} className="mt-6 space-y-6" noValidate>
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
             <div className="sm:col-span-2">
               <label htmlFor="reg-name" className={labelClass}>
                 Name of School <span className="text-red-600">*</span>
@@ -317,7 +317,7 @@ export function RegisterPage({ onSignedIn, onBackHome, onGoSignIn }: RegisterPag
                 School Logo <span className="font-normal text-slate-700">(optional)</span>
               </label>
 
-              <div className="mt-1.5 flex flex-wrap items-center gap-3">
+              <div className="mt-2 flex flex-wrap items-center gap-3.5">
                 <input
                   ref={fileInputRef}
                   id="reg-logo"
@@ -329,20 +329,20 @@ export function RegisterPage({ onSignedIn, onBackHome, onGoSignIn }: RegisterPag
                 <button
                   type="button"
                   onClick={() => fileInputRef.current?.click()}
-                  className="inline-flex h-11 items-center gap-2 rounded-xl border-2 border-slate-500 bg-white px-4 text-sm font-bold text-navy-ink transition-colors hover:bg-surface-mist focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue sm:h-12 sm:px-5 sm:text-base"
+                  className="inline-flex h-12 items-center gap-2.5 rounded-xl border-2 border-slate-500 bg-white px-5 text-[15px] font-bold text-navy-ink transition-colors hover:bg-surface-mist focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue sm:h-[52px] sm:px-6 sm:text-[17px]"
                 >
-                  <Upload className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden="true" />
+                  <Upload className="h-5 w-5" aria-hidden="true" />
                   <span>{logoDataUrl ? 'Change Logo' : 'Upload Logo'}</span>
                 </button>
 
                 {logoDataUrl ? (
-                  <div className="flex items-center gap-2.5 rounded-xl border border-slate-200 bg-surface-mist px-3 py-1.5">
+                  <div className="flex items-center gap-2.5 rounded-xl border border-slate-200 bg-surface-mist px-3.5 py-2">
                     <img
                       src={logoDataUrl}
                       alt="School logo preview"
-                      className="h-9 w-9 rounded bg-white object-contain"
+                      className="h-10 w-10 rounded bg-white object-contain"
                     />
-                    <span className="max-w-[160px] truncate text-xs text-slate-700 sm:max-w-[220px] sm:text-sm">
+                    <span className="max-w-[180px] truncate text-[13px] text-slate-700 sm:max-w-[240px] sm:text-sm">
                       {logoFileName}
                     </span>
                     <button
@@ -351,14 +351,14 @@ export function RegisterPage({ onSignedIn, onBackHome, onGoSignIn }: RegisterPag
                       aria-label="Remove logo"
                       className="rounded-lg p-1 text-slate-700 hover:bg-slate-200 hover:text-navy-ink"
                     >
-                      <X className="h-4 w-4 sm:h-5 sm:w-5" />
+                      <X className="h-5 w-5" />
                     </button>
                   </div>
                 ) : (
-                  <span className="text-xs text-slate-700 sm:text-sm">No file chosen</span>
+                  <span className="text-[13px] text-slate-700 sm:text-sm">No file chosen</span>
                 )}
               </div>
-              <p className="mt-1.5 text-xs text-slate-700 sm:text-sm">
+              <p className="mt-1.5 text-[13px] text-slate-700 sm:text-sm">
                 PNG, JPEG, or WebP up to 500 KB.
               </p>
             </div>
@@ -377,7 +377,7 @@ export function RegisterPage({ onSignedIn, onBackHome, onGoSignIn }: RegisterPag
                 placeholder="Create a username"
                 className={inputClass}
               />
-              <p className="mt-1.5 text-xs text-slate-700 sm:text-sm">
+              <p className="mt-1.5 text-[13px] text-slate-700 sm:text-sm">
                 Letters, numbers, dots, underscores, or hyphens (3–32 characters).
               </p>
             </div>
@@ -395,13 +395,13 @@ export function RegisterPage({ onSignedIn, onBackHome, onGoSignIn }: RegisterPag
                   onChange={(e) => setPassword(e.target.value)}
                   required
                   placeholder="Create a login password"
-                  className="block h-11 w-full rounded-xl border-2 border-slate-500 bg-white pr-12 pl-3.5 text-sm font-medium text-slate-950 shadow-xs placeholder:text-slate-600 transition-colors focus:border-brand-blue focus:bg-white focus:ring-2 focus:ring-brand-blue/25 focus:outline-none sm:h-12 sm:pr-14 sm:pl-4 sm:text-base"
+                  className="block h-12 w-full rounded-xl border-2 border-slate-500 bg-white pr-13 pl-4 text-[15px] font-medium text-slate-950 shadow-xs placeholder:text-slate-600 transition-colors focus:border-brand-blue focus:bg-white focus:ring-2 focus:ring-brand-blue/25 focus:outline-none sm:h-[52px] sm:pr-14 sm:text-[17px]"
                 />
                 <button
                   type="button"
                   onClick={() => setShowPassword((prev) => !prev)}
                   aria-label={showPassword ? 'Hide password' : 'Show password'}
-                  className="absolute top-0 right-0 flex h-11 w-11 items-center justify-center text-slate-700 hover:text-navy-ink sm:h-12 sm:w-12"
+                  className="absolute top-0 right-0 flex h-12 w-12 items-center justify-center text-slate-700 hover:text-navy-ink sm:h-[52px] sm:w-[52px]"
                 >
                   {showPassword ? (
                     <EyeOff className="h-5 w-5" />
@@ -416,17 +416,17 @@ export function RegisterPage({ onSignedIn, onBackHome, onGoSignIn }: RegisterPag
           {error && (
             <div
               role="alert"
-              className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-medium text-red-700 sm:text-base"
+              className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-[15px] font-medium text-red-700 sm:text-base"
             >
               {error}
             </div>
           )}
 
-          <div className="flex justify-end pt-1">
+          <div className="flex justify-end pt-1.5">
             <button
               type="submit"
               disabled={!allRequiredFilled || submitting}
-              className={`inline-flex h-11 items-center justify-center rounded-xl px-8 font-display text-base font-bold transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow-500 sm:h-12 sm:px-10 sm:text-lg ${
+              className={`inline-flex h-12 items-center justify-center rounded-xl px-9 font-display text-[17px] font-bold transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow-500 sm:h-[52px] sm:px-11 sm:text-lg ${
                 allRequiredFilled && !submitting
                   ? 'cursor-pointer bg-yellow-400 text-navy-ink shadow-md hover:bg-yellow-500'
                   : 'cursor-not-allowed bg-slate-300 text-white opacity-75'
@@ -444,22 +444,22 @@ export function RegisterPage({ onSignedIn, onBackHome, onGoSignIn }: RegisterPag
           role="dialog"
           aria-modal="true"
           aria-labelledby="reg-success-title"
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/55 p-5"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/55 p-4"
         >
-          <div className="w-full max-w-[360px] rounded-2xl bg-white p-5 shadow-2xl sm:max-w-md sm:rounded-3xl sm:p-7">
+          <div className="w-full max-w-[400px] rounded-3xl bg-white p-6 shadow-2xl sm:max-w-lg sm:p-8">
             <div className="flex items-start justify-between gap-3">
-              <div className="flex items-center gap-2.5">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-emerald-700 sm:h-11 sm:w-11">
-                  <CheckCircle2 className="h-5 w-5 sm:h-6 sm:w-6" aria-hidden="true" />
+              <div className="flex items-center gap-3">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-emerald-700 sm:h-12 sm:w-12">
+                  <CheckCircle2 className="h-6 w-6" aria-hidden="true" />
                 </div>
                 <div>
                   <h2
                     id="reg-success-title"
-                    className="font-display text-lg font-bold text-navy-ink sm:text-2xl"
+                    className="font-display text-xl font-bold text-navy-ink sm:text-2xl"
                   >
                     Registration Successful
                   </h2>
-                  <p className="text-sm text-slate-600 sm:text-base">{successSchoolName}</p>
+                  <p className="text-[15px] text-slate-600 sm:text-base">{successSchoolName}</p>
                 </div>
               </div>
               <button
@@ -473,20 +473,20 @@ export function RegisterPage({ onSignedIn, onBackHome, onGoSignIn }: RegisterPag
             </div>
 
             {syncWarning && (
-              <div role="alert" className="mt-3 rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-2 text-xs font-semibold text-amber-800 sm:text-sm">
+              <div role="alert" className="mt-3.5 rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-2.5 text-[13px] font-semibold text-amber-800 sm:text-sm">
                 {syncWarning}
               </div>
             )}
 
-            <form onSubmit={handlePopupSignIn} className="mt-4 space-y-4">
-              <p className="text-sm text-slate-600 sm:text-base">
+            <form onSubmit={handlePopupSignIn} className="mt-5 space-y-4">
+              <p className="text-[15px] text-slate-600 sm:text-base">
                 Sign in with your username and password.
               </p>
 
               <div>
                 <label
                   htmlFor="popup-signin-username"
-                  className="block text-sm font-bold text-navy-ink sm:text-base"
+                  className="block text-[15px] font-bold text-navy-ink sm:text-[17px]"
                 >
                   Username
                 </label>
@@ -499,14 +499,14 @@ export function RegisterPage({ onSignedIn, onBackHome, onGoSignIn }: RegisterPag
                   onChange={(e) => setLoginUsername(e.target.value)}
                   required
                   placeholder="Enter your username"
-                  className="mt-1.5 block h-11 w-full rounded-xl border-2 border-slate-500 bg-white px-3.5 text-sm font-medium text-slate-950 shadow-xs placeholder:text-slate-600 transition-colors focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/25 focus:outline-none sm:h-12 sm:text-base"
+                  className="mt-1.5 block h-12 w-full rounded-xl border-2 border-slate-500 bg-white px-4 text-[15px] font-medium text-slate-950 shadow-xs placeholder:text-slate-600 transition-colors focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/25 focus:outline-none sm:h-[52px] sm:text-[17px]"
                 />
               </div>
 
               <div>
                 <label
                   htmlFor="popup-signin-password"
-                  className="block text-sm font-bold text-navy-ink sm:text-base"
+                  className="block text-[15px] font-bold text-navy-ink sm:text-[17px]"
                 >
                   Password
                 </label>
@@ -519,13 +519,13 @@ export function RegisterPage({ onSignedIn, onBackHome, onGoSignIn }: RegisterPag
                     onChange={(e) => setLoginPassword(e.target.value)}
                     required
                     placeholder="Enter your password"
-                    className="block h-11 w-full rounded-xl border-2 border-slate-500 bg-white pr-12 pl-3.5 text-sm font-medium text-slate-950 shadow-xs placeholder:text-slate-600 transition-colors focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/25 focus:outline-none sm:h-12 sm:text-base"
+                    className="block h-12 w-full rounded-xl border-2 border-slate-500 bg-white pr-13 pl-4 text-[15px] font-medium text-slate-950 shadow-xs placeholder:text-slate-600 transition-colors focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/25 focus:outline-none sm:h-[52px] sm:text-[17px]"
                   />
                   <button
                     type="button"
                     onClick={() => setShowLoginPassword((prev) => !prev)}
                     aria-label={showLoginPassword ? 'Hide password' : 'Show password'}
-                    className="absolute top-0 right-0 flex h-11 w-11 items-center justify-center text-slate-700 hover:text-navy-ink sm:h-12 sm:w-12"
+                    className="absolute top-0 right-0 flex h-12 w-12 items-center justify-center text-slate-700 hover:text-navy-ink sm:h-[52px] sm:w-[52px]"
                   >
                     {showLoginPassword ? (
                       <EyeOff className="h-5 w-5" />
@@ -537,23 +537,23 @@ export function RegisterPage({ onSignedIn, onBackHome, onGoSignIn }: RegisterPag
               </div>
 
               {loginError && (
-                <p role="alert" className="text-sm font-medium text-red-700">
+                <p role="alert" className="text-[15px] font-medium text-red-700">
                   {loginError}
                 </p>
               )}
 
-              <div className="flex justify-end gap-2.5 pt-1">
+              <div className="flex justify-end gap-3 pt-1.5">
                 <button
                   type="button"
                   onClick={onBackHome}
-                  className="inline-flex h-10 items-center rounded-xl bg-yellow-400 px-5 text-sm font-bold text-navy-ink shadow-xs transition-colors hover:bg-yellow-500 sm:h-11 sm:text-base"
+                  className="inline-flex h-11 items-center rounded-xl bg-yellow-400 px-5 text-[15px] font-bold text-navy-ink shadow-xs transition-colors hover:bg-yellow-500 sm:h-12 sm:text-base"
                 >
                   Home
                 </button>
                 <button
                   type="submit"
                   disabled={!loginUsername.trim() || !loginPassword || loginSubmitting}
-                  className="inline-flex h-10 items-center rounded-xl bg-brand-blue px-6 font-display text-sm font-bold text-white shadow-md hover:bg-navy-ink disabled:cursor-not-allowed disabled:opacity-60 sm:h-11 sm:text-base"
+                  className="inline-flex h-11 items-center rounded-xl bg-brand-blue px-7 font-display text-[15px] font-bold text-white shadow-md hover:bg-navy-ink disabled:cursor-not-allowed disabled:opacity-60 sm:h-12 sm:text-base"
                 >
                   {loginSubmitting ? 'Signing In...' : 'Sign In'}
                 </button>
