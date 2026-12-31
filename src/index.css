@@ -1,0 +1,332 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Roboto", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Roboto", ui-sans-serif, system-ui, sans-serif;
+  --color-navy-ink: #02245f;
+  --color-deep-royal: #0b3c8a;
+  --color-brand-blue: #0b57bc;
+  --color-brand-gold: #d98a1c;
+  --color-surface-mist: #f6f8fc;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #ffffff;
+    color: #0f172a;
+    font-family: var(--font-sans);
+  }
+
+  body,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: var(--font-sans);
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+html.inspect-guard-locked,
+html.inspect-guard-locked body,
+html.inspect-guard-locked body *:not(input):not(textarea):not(select):not([contenteditable="true"]) {
+  -webkit-touch-callout: none !important;
+  -webkit-user-select: none !important;
+  user-select: none !important;
+}
+
+html.inspect-guard-locked :is(input, textarea, select, [contenteditable="true"]) {
+  -webkit-touch-callout: default !important;
+  -webkit-user-select: text !important;
+  user-select: text !important;
+}
+
+.dashboard-canvas {
+  background-color: #f3f6fb;
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(11, 87, 188, 0.08), transparent 65%),
+    radial-gradient(rgba(2, 36, 95, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 24px 24px;
+}
+
+.dashboard-header {
+  background: linear-gradient(135deg, #001847 0%, #002060 55%, #09357c 100%);
+  border-bottom: 3px solid #facc15;
+  box-shadow: 0 8px 24px -16px rgba(0, 24, 71, 0.55);
+}
+
+.exec-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(203, 213, 225, 0.85);
+  box-shadow:
+    0 1px 2px rgba(2, 36, 95, 0.04),
+    0 10px 28px -18px rgba(2, 36, 95, 0.12);
+}
+
+.exec-card-hover {
+  transition:
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.exec-card-hover:hover {
+  transform: translateY(-2px);
+  border-color: rgba(0, 32, 96, 0.32);
+  box-shadow:
+    0 4px 10px rgba(2, 36, 95, 0.06),
+    0 18px 34px -20px rgba(2, 36, 95, 0.18);
+}
+
+.welcome-stroke {
+  -webkit-text-stroke: 1.5px #0b57bc;
+  paint-order: stroke fill;
+}
+
+@media (width >= 40rem) {
+  .welcome-stroke {
+    -webkit-text-stroke: 2.5px #0b57bc;
+  }
+}
+
+@keyframes welcome-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.18;
+  }
+}
+
+.welcome-blink {
+  animation: welcome-blink 1.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-blink {
+    animation: none;
+  }
+}
+
+@keyframes portal-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes portal-card-in {
+  0% {
+    opacity: 0.2;
+    clip-path: circle(0% at 50% 35%);
+    transform: scale(0.88);
+  }
+  45% {
+    opacity: 1;
+    clip-path: circle(36% at 50% 38%);
+    transform: scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    clip-path: circle(150% at 50% 50%);
+    transform: scale(1);
+  }
+}
+
+@keyframes portal-ring-expand {
+  0% {
+    opacity: 0.75;
+    transform: translate(-50%, -50%) scale(0.18);
+  }
+  70% {
+    opacity: 0.35;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.8);
+  }
+}
+
+@keyframes portal-logo-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.4) rotate(-25deg);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.08) rotate(4deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes portal-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes portal-sheen-sweep {
+  0% {
+    transform: translateX(-130%) skewX(-18deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+    opacity: 0;
+  }
+}
+
+.portal-backdrop-anim {
+  animation: portal-backdrop-in 320ms ease-out backwards;
+}
+
+.portal-card-anim {
+  animation: portal-card-in 780ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.portal-ring-1 {
+  animation: portal-ring-expand 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.portal-ring-2 {
+  animation: portal-ring-expand 1050ms cubic-bezier(0.16, 1, 0.3, 1) 140ms both;
+}
+
+.portal-logo-anim {
+  animation: portal-logo-pop 560ms cubic-bezier(0.22, 1, 0.36, 1) 240ms backwards;
+}
+
+.portal-step-1 {
+  animation: portal-fade-up 420ms cubic-bezier(0.22, 1, 0.36, 1) 360ms backwards;
+}
+
+.portal-step-2 {
+  animation: portal-fade-up 420ms cubic-bezier(0.22, 1, 0.36, 1) 440ms backwards;
+}
+
+.portal-step-3 {
+  animation: portal-fade-up 420ms cubic-bezier(0.22, 1, 0.36, 1) 500ms backwards;
+}
+
+.portal-step-4 {
+  animation: portal-fade-up 400ms cubic-bezier(0.22, 1, 0.36, 1) 560ms backwards;
+}
+
+.portal-step-5 {
+  animation: portal-fade-up 400ms cubic-bezier(0.22, 1, 0.36, 1) 620ms backwards;
+}
+
+.portal-panel-anim {
+  animation: portal-fade-up 340ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.portal-sheen-anim {
+  animation: portal-sheen-sweep 1050ms ease-in-out 420ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portal-backdrop-anim,
+  .portal-card-anim,
+  .portal-ring-1,
+  .portal-ring-2,
+  .portal-logo-anim,
+  .portal-step-1,
+  .portal-step-2,
+  .portal-step-3,
+  .portal-step-4,
+  .portal-step-5,
+  .portal-panel-anim,
+  .portal-sheen-anim {
+    animation: none;
+  }
+  .portal-ring-1,
+  .portal-ring-2 {
+    display: none;
+  }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 10mm;
+}
+
+@page landscape-a4 {
+  size: A4 landscape;
+  margin: 8mm;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-root {
+    display: block !important;
+    position: static !important;
+    inset: auto !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  .print-landscape-root {
+    page: landscape-a4;
+  }
+
+  .report-card-sheet {
+    page-break-after: always;
+    break-after: page;
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    max-width: 190mm !important;
+  }
+
+  .report-card-sheet:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+}

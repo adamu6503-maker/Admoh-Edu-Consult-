@@ -1,0 +1,6 @@
+{
+  "name": "Admoh Edu Consult",
+  "description": "Multi-school management system homepage for Admoh Edu Consult.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
