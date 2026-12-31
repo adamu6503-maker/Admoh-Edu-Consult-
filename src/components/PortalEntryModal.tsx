@@ -185,21 +185,21 @@ export function PortalEntryModal({
       role="dialog"
       aria-modal="true"
       aria-labelledby="portal-entry-title"
-      className="portal-backdrop-anim fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-[#00184a] bg-[radial-gradient(circle_at_top,#0c3582_0%,#00184a_62%,#000f30_100%)] p-3 sm:p-8"
+      className="portal-backdrop-anim fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-[#00184a] bg-[radial-gradient(circle_at_top,#0c3582_0%,#00184a_62%,#000f30_100%)] p-5 sm:p-6"
     >
       {/* Expanding circle ripple rings behind the card */}
       <div
         aria-hidden="true"
-        className="portal-ring-1 pointer-events-none fixed top-[42%] left-1/2 h-[520px] w-[520px] rounded-full border-4 border-yellow-400/80 sm:h-[680px] sm:w-[680px]"
+        className="portal-ring-1 pointer-events-none fixed top-1/2 left-1/2 h-[300px] w-[300px] rounded-full border-4 border-yellow-400/80 sm:h-[400px] sm:w-[400px]"
       />
       <div
         aria-hidden="true"
-        className="portal-ring-2 pointer-events-none fixed top-[42%] left-1/2 h-[520px] w-[520px] rounded-full border-[3px] border-white/50 sm:h-[680px] sm:w-[680px]"
+        className="portal-ring-2 pointer-events-none fixed top-1/2 left-1/2 h-[300px] w-[300px] rounded-full border-[3px] border-white/50 sm:h-[400px] sm:w-[400px]"
       />
 
-      <div className="portal-card-anim relative z-10 my-auto w-full max-w-[880px] overflow-hidden rounded-[36px] bg-white shadow-[0_36px_100px_-14px_rgba(0,0,0,0.62)] ring-1 ring-white/15">
-        {/* Golden Curved Arch Header (matches reference) */}
-        <div className="relative overflow-hidden bg-[linear-gradient(155deg,#f3c637_0%,#e5a613_52%,#cc8a05_100%)] px-6 pt-10 pb-18 text-center sm:px-14 sm:pt-14 sm:pb-24">
+      <div className="portal-card-anim relative z-10 my-auto w-full max-w-[320px] overflow-hidden rounded-3xl bg-white shadow-[0_28px_70px_-14px_rgba(0,0,0,0.62)] ring-1 ring-white/15 sm:max-w-[390px]">
+        {/* Golden Curved Arch Header */}
+        <div className="relative overflow-hidden bg-[linear-gradient(155deg,#f3c637_0%,#e5a613_52%,#cc8a05_100%)] px-5 pt-5 pb-8 text-center sm:px-6 sm:pt-6 sm:pb-10">
           {/* One-shot soft golden sheen sweep on entrance */}
           <div
             aria-hidden="true"
@@ -224,23 +224,23 @@ export function PortalEntryModal({
             type="button"
             onClick={onViewHomepage}
             aria-label="Close popup and view homepage"
-            className="absolute top-5 right-5 z-10 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/45 text-[#002060] transition-colors hover:bg-white/75 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#002060]"
+            className="absolute top-2.5 right-2.5 z-10 inline-flex h-7 w-7 items-center justify-center rounded-full bg-white/50 text-[#002060] transition-colors hover:bg-white/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#002060]"
           >
-            <X className="h-6 w-6" aria-hidden="true" />
+            <X className="h-4 w-4" aria-hidden="true" />
           </button>
 
           {/* Circular White Logo Badge */}
-          <div className="portal-logo-anim relative z-10 mx-auto flex h-28 w-28 items-center justify-center rounded-full bg-white shadow-[0_12px_32px_rgba(0,32,96,0.22)] ring-4 ring-white/55 sm:h-32 sm:w-32">
-            <AdmohLogoMark className="h-16 w-16 sm:h-20 sm:w-20" />
+          <div className="portal-logo-anim relative z-10 mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-white shadow-[0_10px_24px_rgba(0,32,96,0.22)] ring-[3px] ring-white/60 sm:h-16 sm:w-16">
+            <AdmohLogoMark className="h-9 w-9 sm:h-10 sm:w-10" />
           </div>
 
           <h1
             id="portal-entry-title"
-            className="portal-step-1 relative z-10 mt-6 font-display text-[2.6rem] leading-tight font-extrabold tracking-tight text-[#002060] sm:text-6xl"
+            className="portal-step-1 relative z-10 mt-2.5 font-display text-xl leading-tight font-extrabold tracking-tight text-[#002060] sm:text-2xl"
           >
             Admoh Edu Consult
           </h1>
-          <p className="portal-step-2 relative z-10 mx-auto mt-3.5 max-w-[40ch] text-xl font-semibold leading-snug text-white [text-shadow:0_1px_1px_rgba(0,24,71,0.38)] sm:text-2xl">
+          <p className="portal-step-2 relative z-10 mx-auto mt-1 max-w-[30ch] text-[11px] leading-snug font-semibold text-white [text-shadow:0_1px_1px_rgba(0,24,71,0.38)] sm:text-xs">
             School management portal for attendance, SBA and exam scores, report cards, and fees.
           </p>
 
@@ -249,26 +249,26 @@ export function PortalEntryModal({
             aria-hidden="true"
             viewBox="0 0 780 64"
             preserveAspectRatio="none"
-            className="pointer-events-none absolute inset-x-0 bottom-[-1px] h-14 w-full sm:h-16"
+            className="pointer-events-none absolute inset-x-0 bottom-[-1px] h-7 w-full sm:h-8"
           >
             <path d="M0,14 Q390,78 780,14 L780,64 L0,64 Z" fill="#ffffff" />
           </svg>
         </div>
 
         {/* Form Body */}
-        <div className="px-6 pt-3 pb-9 sm:px-14 sm:pb-12">
+        <div className="px-4 pt-1.5 pb-4 sm:px-6 sm:pt-2 sm:pb-5">
           {/* Top 3-Option Selector: Staff | Admin | Register */}
           <div
             role="tablist"
             aria-label="Portal access options"
-            className="portal-step-3 grid grid-cols-3 gap-2 rounded-2xl border border-slate-300 bg-slate-50 p-2 shadow-xs"
+            className="portal-step-3 grid grid-cols-3 gap-1 rounded-xl border border-slate-300 bg-slate-50 p-1 shadow-xs"
           >
             <button
               type="button"
               role="tab"
               aria-selected={tab === 'staff'}
               onClick={() => switchTab('staff')}
-              className={`rounded-xl py-4 font-display text-2xl font-bold transition-colors sm:py-5 sm:text-3xl ${
+              className={`rounded-lg py-1.5 font-display text-xs font-bold transition-colors sm:py-2 sm:text-sm ${
                 tab === 'staff'
                   ? 'bg-[#002060] text-white shadow-sm'
                   : 'text-slate-700 hover:bg-slate-200/70 hover:text-[#002060]'
@@ -281,7 +281,7 @@ export function PortalEntryModal({
               role="tab"
               aria-selected={tab === 'admin'}
               onClick={() => switchTab('admin')}
-              className={`rounded-xl py-4 font-display text-2xl font-bold transition-colors sm:py-5 sm:text-3xl ${
+              className={`rounded-lg py-1.5 font-display text-xs font-bold transition-colors sm:py-2 sm:text-sm ${
                 tab === 'admin'
                   ? 'bg-[#002060] text-white shadow-sm'
                   : 'text-slate-700 hover:bg-slate-200/70 hover:text-[#002060]'
@@ -294,7 +294,7 @@ export function PortalEntryModal({
               role="tab"
               aria-selected={false}
               onClick={onOpenRegister}
-              className="rounded-xl py-4 font-display text-2xl font-bold text-[#002060] transition-colors hover:bg-amber-100/90 sm:py-5 sm:text-3xl"
+              className="rounded-lg py-1.5 font-display text-xs font-bold text-[#002060] transition-colors hover:bg-amber-100/90 sm:py-2 sm:text-sm"
             >
               Register
             </button>
@@ -303,7 +303,7 @@ export function PortalEntryModal({
           {error && (
             <div
               role="alert"
-              className="mt-6 rounded-xl border border-red-200 bg-red-50 px-5 py-4 text-lg font-medium text-red-700"
+              className="mt-3 rounded-xl border border-red-200 bg-red-50 px-3 py-2 text-xs font-medium text-red-700 sm:text-sm"
             >
               {error}
             </div>
@@ -311,12 +311,12 @@ export function PortalEntryModal({
 
           {/* EMPTY PROMPT BEFORE SELECTION */}
           {tab === null && (
-            <div className="portal-step-4 mt-8 space-y-4 text-center">
-              <h2 className="font-display text-4xl font-extrabold tracking-tight text-[#002060] sm:text-5xl">
+            <div className="portal-step-4 mt-3.5 space-y-1.5 text-center">
+              <h2 className="font-display text-lg font-extrabold tracking-tight text-[#002060] sm:text-xl">
                 Welcome
               </h2>
-              <div aria-hidden="true" className="mx-auto h-1.5 w-20 rounded-full bg-[#e6ae19]" />
-              <p className="text-xl font-medium text-slate-800 sm:text-2xl">
+              <div aria-hidden="true" className="mx-auto h-[3px] w-10 rounded-full bg-[#e6ae19]" />
+              <p className="text-xs font-medium text-slate-800 sm:text-sm">
                 Tap <strong>Staff</strong>, <strong>Admin</strong>, or <strong>Register</strong> above to continue.
               </p>
             </div>
@@ -324,13 +324,13 @@ export function PortalEntryModal({
 
           {/* STAFF TAB */}
           {tab === 'staff' && (
-            <form key="staff-form" onSubmit={handleStaffSubmit} className="portal-panel-anim mt-7 space-y-6">
+            <form key="staff-form" onSubmit={handleStaffSubmit} className="portal-panel-anim mt-3 space-y-2.5">
               <div>
-                <h2 className="font-display text-4xl font-extrabold tracking-tight text-[#002060] sm:text-5xl">
+                <h2 className="font-display text-lg font-extrabold tracking-tight text-[#002060] sm:text-xl">
                   Staff Access
                 </h2>
-                <div aria-hidden="true" className="mt-2.5 h-1.5 w-20 rounded-full bg-[#e6ae19]" />
-                <p className="mt-3 text-lg font-medium text-slate-700 sm:text-2xl">
+                <div aria-hidden="true" className="mt-1 h-[3px] w-10 rounded-full bg-[#e6ae19]" />
+                <p className="mt-1 text-[11px] font-medium text-slate-700 sm:text-xs">
                   Enter your Staff ID to open your dashboard
                 </p>
               </div>
@@ -338,13 +338,13 @@ export function PortalEntryModal({
               <div>
                 <label
                   htmlFor="entry-staff-id"
-                  className="mb-2 block text-lg font-bold text-[#002060] sm:text-xl"
+                  className="mb-1 block text-xs font-bold text-[#002060] sm:text-sm"
                 >
                   Staff ID
                 </label>
                 <div className="relative">
                   <User
-                    className="pointer-events-none absolute top-1/2 left-4 h-6 w-6 -translate-y-1/2 text-slate-600"
+                    className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-600"
                     aria-hidden="true"
                   />
                   <input
@@ -356,7 +356,7 @@ export function PortalEntryModal({
                     value={staffId}
                     onChange={(e) => setStaffId(e.target.value)}
                     placeholder="e.g. STF-1001"
-                    className="h-16 w-full rounded-xl border-2 border-slate-500 bg-white pr-5 pl-14 text-xl font-medium text-slate-950 placeholder:text-slate-600 shadow-xs transition focus:border-[#002060] focus:bg-white focus:ring-2 focus:ring-[#003da5]/25 focus:outline-none sm:h-[72px] sm:text-2xl"
+                    className="h-10 w-full rounded-xl border-2 border-slate-500 bg-white pr-4 pl-9 text-sm font-medium text-slate-950 placeholder:text-slate-600 shadow-xs transition focus:border-[#002060] focus:bg-white focus:ring-2 focus:ring-[#003da5]/25 focus:outline-none"
                   />
                 </div>
               </div>
@@ -365,13 +365,13 @@ export function PortalEntryModal({
                 <div>
                   <label
                     htmlFor="entry-staff-school"
-                    className="mb-2 block text-lg font-bold text-[#002060] sm:text-xl"
+                    className="mb-1 block text-xs font-bold text-[#002060]"
                   >
                     School Username
                   </label>
                   <div className="relative">
                     <Building2
-                      className="pointer-events-none absolute top-1/2 left-4 h-6 w-6 -translate-y-1/2 text-slate-600"
+                      className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-600"
                       aria-hidden="true"
                     />
                     <input
@@ -382,7 +382,7 @@ export function PortalEntryModal({
                       value={schoolUsername}
                       onChange={(e) => setSchoolUsername(e.target.value)}
                       placeholder="Enter your school username"
-                      className="h-16 w-full rounded-xl border-2 border-slate-500 bg-white pr-5 pl-14 text-xl font-medium text-slate-950 placeholder:text-slate-600 shadow-xs transition focus:border-[#002060] focus:bg-white focus:ring-2 focus:ring-[#003da5]/25 focus:outline-none sm:h-[72px] sm:text-2xl"
+                      className="h-10 w-full rounded-xl border-2 border-slate-500 bg-white pr-4 pl-9 text-sm font-medium text-slate-950 placeholder:text-slate-600 shadow-xs transition focus:border-[#002060] focus:bg-white focus:ring-2 focus:ring-[#003da5]/25 focus:outline-none"
                     />
                   </div>
                 </div>
@@ -391,14 +391,14 @@ export function PortalEntryModal({
               <button
                 type="submit"
                 disabled={submitting}
-                className="relative flex h-16 w-full items-center justify-center rounded-xl bg-[linear-gradient(90deg,#0044b5_0%,#002060_100%)] px-16 font-display text-xl font-bold text-white shadow-[0_14px_30px_-8px_rgba(0,32,96,0.55)] transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#002060] disabled:opacity-65 sm:h-[72px] sm:text-2xl"
+                className="relative flex h-10 w-full items-center justify-center rounded-xl bg-[linear-gradient(90deg,#0044b5_0%,#002060_100%)] px-10 font-display text-sm font-bold text-white shadow-[0_10px_22px_-8px_rgba(0,32,96,0.55)] transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#002060] disabled:opacity-65 sm:h-11"
               >
                 <span>{submitting ? 'Opening...' : 'Open Dashboard'}</span>
                 <span
                   aria-hidden="true"
-                  className="absolute right-3.5 flex h-11 w-11 items-center justify-center rounded-full bg-white/15"
+                  className="absolute right-2 flex h-6 w-6 items-center justify-center rounded-full bg-white/15 sm:h-7 sm:w-7"
                 >
-                  <ArrowRight className="h-6 w-6 text-white" />
+                  <ArrowRight className="h-3.5 w-3.5 text-white sm:h-4 sm:w-4" />
                 </span>
               </button>
             </form>
@@ -406,13 +406,13 @@ export function PortalEntryModal({
 
           {/* ADMIN SIGN-IN TAB */}
           {tab === 'admin' && !forgotOpen && (
-            <form key="admin-form" onSubmit={handleAdminSubmit} className="portal-panel-anim mt-7 space-y-6">
+            <form key="admin-form" onSubmit={handleAdminSubmit} className="portal-panel-anim mt-3 space-y-2.5">
               <div>
-                <h2 className="font-display text-4xl font-extrabold tracking-tight text-[#002060] sm:text-5xl">
+                <h2 className="font-display text-lg font-extrabold tracking-tight text-[#002060] sm:text-xl">
                   Welcome Back
                 </h2>
-                <div aria-hidden="true" className="mt-2.5 h-1.5 w-20 rounded-full bg-[#e6ae19]" />
-                <p className="mt-3 text-lg font-medium text-slate-700 sm:text-2xl">
+                <div aria-hidden="true" className="mt-1 h-[3px] w-10 rounded-full bg-[#e6ae19]" />
+                <p className="mt-1 text-[11px] font-medium text-slate-700 sm:text-xs">
                   Please sign in to continue
                 </p>
               </div>
@@ -420,13 +420,13 @@ export function PortalEntryModal({
               <div>
                 <label
                   htmlFor="entry-admin-user"
-                  className="mb-2 block text-lg font-bold text-[#002060] sm:text-xl"
+                  className="mb-1 block text-xs font-bold text-[#002060] sm:text-sm"
                 >
                   Username
                 </label>
                 <div className="relative">
                   <User
-                    className="pointer-events-none absolute top-1/2 left-4 h-6 w-6 -translate-y-1/2 text-slate-600"
+                    className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-600"
                     aria-hidden="true"
                   />
                   <input
@@ -436,7 +436,7 @@ export function PortalEntryModal({
                     value={username}
                     onChange={(e) => setUsername(e.target.value)}
                     placeholder="Enter your username"
-                    className="h-16 w-full rounded-xl border-2 border-slate-500 bg-white pr-5 pl-14 text-xl font-medium text-slate-950 placeholder:text-slate-600 shadow-xs transition focus:border-[#002060] focus:bg-white focus:ring-2 focus:ring-[#003da5]/25 focus:outline-none sm:h-[72px] sm:text-2xl"
+                    className="h-10 w-full rounded-xl border-2 border-slate-500 bg-white pr-4 pl-9 text-sm font-medium text-slate-950 placeholder:text-slate-600 shadow-xs transition focus:border-[#002060] focus:bg-white focus:ring-2 focus:ring-[#003da5]/25 focus:outline-none"
                   />
                 </div>
               </div>
@@ -444,13 +444,13 @@ export function PortalEntryModal({
               <div>
                 <label
                   htmlFor="entry-admin-pass"
-                  className="mb-2 block text-lg font-bold text-[#002060] sm:text-xl"
+                  className="mb-1 block text-xs font-bold text-[#002060]"
                 >
                   Password
                 </label>
                 <div className="relative">
                   <Lock
-                    className="pointer-events-none absolute top-1/2 left-4 h-6 w-6 -translate-y-1/2 text-slate-600"
+                    className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-600"
                     aria-hidden="true"
                   />
                   <input
@@ -461,30 +461,30 @@ export function PortalEntryModal({
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     placeholder="Enter your password"
-                    className="h-16 w-full rounded-xl border-2 border-slate-500 bg-white pr-14 pl-14 text-xl font-medium text-slate-950 placeholder:text-slate-600 shadow-xs transition focus:border-[#002060] focus:bg-white focus:ring-2 focus:ring-[#003da5]/25 focus:outline-none sm:h-[72px] sm:text-2xl"
+                    className="h-10 w-full rounded-xl border-2 border-slate-500 bg-white pr-10 pl-9 text-sm font-medium text-slate-950 placeholder:text-slate-600 shadow-xs transition focus:border-[#002060] focus:bg-white focus:ring-2 focus:ring-[#003da5]/25 focus:outline-none"
                   />
                   <button
                     type="button"
                     onClick={() => setShowPassword((prev) => !prev)}
                     aria-label={showPassword ? 'Hide password' : 'Show password'}
-                    className="absolute top-1/2 right-3 -translate-y-1/2 rounded-lg p-2.5 text-slate-600 transition-colors hover:bg-slate-100 hover:text-[#002060]"
+                    className="absolute top-1/2 right-2 -translate-y-1/2 rounded-lg p-1 text-slate-600 transition-colors hover:bg-slate-100 hover:text-[#002060]"
                   >
                     {showPassword ? (
-                      <EyeOff className="h-6 w-6" aria-hidden="true" />
+                      <EyeOff className="h-4 w-4" aria-hidden="true" />
                     ) : (
-                      <Eye className="h-6 w-6" aria-hidden="true" />
+                      <Eye className="h-4 w-4" aria-hidden="true" />
                     )}
                   </button>
                 </div>
               </div>
 
-              <div className="flex items-center justify-between text-lg sm:text-xl">
-                <label className="inline-flex cursor-pointer items-center gap-3 font-medium text-slate-600 select-none">
+              <div className="flex items-center justify-between text-xs">
+                <label className="inline-flex cursor-pointer items-center gap-1.5 font-medium text-slate-600 select-none">
                   <input
                     type="checkbox"
                     checked={rememberMe}
                     onChange={(e) => setRememberMe(e.target.checked)}
-                    className="h-5 w-5 rounded border-slate-300 accent-[#002060]"
+                    className="h-3.5 w-3.5 rounded border-slate-300 accent-[#002060]"
                   />
                   <span>Remember Me</span>
                 </label>
@@ -506,14 +506,14 @@ export function PortalEntryModal({
               <button
                 type="submit"
                 disabled={submitting}
-                className="relative flex h-16 w-full items-center justify-center rounded-xl bg-[linear-gradient(90deg,#0044b5_0%,#002060_100%)] px-16 font-display text-xl font-bold text-white shadow-[0_14px_30px_-8px_rgba(0,32,96,0.55)] transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#002060] disabled:opacity-65 sm:h-[72px] sm:text-2xl"
+                className="relative flex h-10 w-full items-center justify-center rounded-xl bg-[linear-gradient(90deg,#0044b5_0%,#002060_100%)] px-10 font-display text-sm font-bold text-white shadow-[0_10px_22px_-8px_rgba(0,32,96,0.55)] transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#002060] disabled:opacity-65 sm:h-11"
               >
                 <span>{submitting ? 'Signing In...' : 'Sign In'}</span>
                 <span
                   aria-hidden="true"
-                  className="absolute right-3.5 flex h-11 w-11 items-center justify-center rounded-full bg-white/15"
+                  className="absolute right-2 flex h-6 w-6 items-center justify-center rounded-full bg-white/15 sm:h-7 sm:w-7"
                 >
-                  <ArrowRight className="h-6 w-6 text-white" />
+                  <ArrowRight className="h-3.5 w-3.5 text-white sm:h-4 sm:w-4" />
                 </span>
               </button>
             </form>
@@ -521,13 +521,13 @@ export function PortalEntryModal({
 
           {/* FORGOT PASSWORD (Phone-only lookup) */}
           {tab === 'admin' && forgotOpen && (
-            <form key="forgot-form" onSubmit={handleForgotSubmit} className="portal-panel-anim mt-7 space-y-6">
+            <form key="forgot-form" onSubmit={handleForgotSubmit} className="portal-panel-anim mt-3 space-y-2.5">
               <div>
-                <h2 className="font-display text-4xl font-extrabold text-[#002060] sm:text-5xl">
+                <h2 className="font-display text-lg font-extrabold text-[#002060] sm:text-xl">
                   Find School Username
                 </h2>
-                <div aria-hidden="true" className="mt-2.5 h-1.5 w-20 rounded-full bg-[#e6ae19]" />
-                <p className="mt-3 text-lg text-slate-700 sm:text-2xl">
+                <div aria-hidden="true" className="mt-1 h-[3px] w-10 rounded-full bg-[#e6ae19]" />
+                <p className="mt-1 text-[11px] text-slate-700 sm:text-xs">
                   Enter the phone number used during registration.
                 </p>
               </div>
@@ -535,13 +535,13 @@ export function PortalEntryModal({
               <div>
                 <label
                   htmlFor="entry-forgot-phone"
-                  className="mb-2 block text-lg font-bold text-[#002060] sm:text-xl"
+                  className="mb-1 block text-xs font-bold text-[#002060]"
                 >
                   Registered Phone Number
                 </label>
                 <div className="relative">
                   <Phone
-                    className="pointer-events-none absolute top-1/2 left-4 h-6 w-6 -translate-y-1/2 text-slate-600"
+                    className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-600"
                     aria-hidden="true"
                   />
                   <input
@@ -551,41 +551,41 @@ export function PortalEntryModal({
                     value={forgotPhone}
                     onChange={(e) => setForgotPhone(e.target.value)}
                     placeholder="e.g. 0240000000"
-                    className="h-16 w-full rounded-xl border-2 border-slate-500 bg-white pr-5 pl-14 text-xl font-medium text-slate-950 placeholder:text-slate-600 shadow-xs transition focus:border-[#002060] focus:bg-white focus:ring-2 focus:ring-[#003da5]/25 focus:outline-none sm:h-[72px] sm:text-2xl"
+                    className="h-10 w-full rounded-xl border-2 border-slate-500 bg-white pr-4 pl-9 text-sm font-medium text-slate-950 placeholder:text-slate-600 shadow-xs transition focus:border-[#002060] focus:bg-white focus:ring-2 focus:ring-[#003da5]/25 focus:outline-none"
                   />
                 </div>
               </div>
 
               {forgotError && (
-                <p className="rounded-xl border border-red-200 bg-red-50 px-5 py-3.5 text-lg font-medium text-red-700">
+                <p className="rounded-xl border border-red-200 bg-red-50 px-3 py-2 text-xs font-medium text-red-700">
                   {forgotError}
                 </p>
               )}
 
               {forgotResult && (
-                <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-5 py-4 text-lg text-emerald-900">
+                <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2.5 text-xs text-emerald-900">
                   <p className="font-bold">{forgotResult.schoolName}</p>
                   <p className="mt-1">
                     Username: <strong>{forgotResult.username}</strong>
                   </p>
-                  <p className="mt-1.5 text-emerald-800">
+                  <p className="mt-1 text-emerald-800">
                     For a password reset, contact WhatsApp <strong>0249582934</strong>.
                   </p>
                 </div>
               )}
 
-              <div className="flex gap-3">
+              <div className="flex gap-2">
                 <button
                   type="button"
                   onClick={() => setForgotOpen(false)}
-                  className="inline-flex h-15 flex-1 items-center justify-center rounded-xl border border-slate-200 bg-white text-lg font-bold text-slate-700 hover:bg-slate-50 sm:h-16 sm:text-xl"
+                  className="inline-flex h-10 flex-1 items-center justify-center rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-700 hover:bg-slate-50 sm:text-sm"
                 >
                   Back to Sign In
                 </button>
                 <button
                   type="submit"
                   disabled={forgotLoading}
-                  className="inline-flex h-15 flex-1 items-center justify-center rounded-xl bg-[#002060] text-lg font-bold text-white hover:bg-brand-blue disabled:opacity-65 sm:h-16 sm:text-xl"
+                  className="inline-flex h-10 flex-1 items-center justify-center rounded-xl bg-[#002060] text-xs font-bold text-white hover:bg-brand-blue disabled:opacity-65 sm:text-sm"
                 >
                   {forgotLoading ? 'Searching...' : 'Find Account'}
                 </button>
@@ -595,43 +595,43 @@ export function PortalEntryModal({
 
           {/* Register CTA (shown when no tab is selected yet) */}
           {tab === null && (
-            <div className="portal-step-5 mt-8 text-center">
-              <p className="mb-3.5 text-xl font-bold text-[#002060] sm:text-2xl">New school?</p>
+            <div className="portal-step-5 mt-3.5 text-center">
+              <p className="mb-1.5 text-xs font-bold text-[#002060] sm:text-sm">New school?</p>
               <button
                 type="button"
                 onClick={onOpenRegister}
-                className="relative flex h-[68px] w-full items-center justify-center rounded-full bg-[linear-gradient(180deg,#f7cf48_0%,#e2a414_100%)] px-16 font-display text-2xl font-extrabold text-[#002060] shadow-[0_12px_26px_-6px_rgba(226,164,20,0.65)] transition hover:brightness-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e2a414] sm:h-[76px] sm:text-3xl"
+                className="relative flex h-10 w-full items-center justify-center rounded-full bg-[linear-gradient(180deg,#f7cf48_0%,#e2a414_100%)] px-10 font-display text-sm font-extrabold text-[#002060] shadow-[0_10px_22px_-6px_rgba(226,164,20,0.65)] transition hover:brightness-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e2a414] sm:h-11 sm:text-base"
               >
                 <span>Register</span>
                 <span
                   aria-hidden="true"
-                  className="absolute right-3.5 flex h-12 w-12 items-center justify-center rounded-full bg-[#002060]"
+                  className="absolute right-1.5 flex h-7 w-7 items-center justify-center rounded-full bg-[#002060]"
                 >
-                  <ArrowRight className="h-6 w-6 text-white" />
+                  <ArrowRight className="h-3.5 w-3.5 text-white" />
                 </span>
               </button>
             </div>
           )}
 
           {/* Secure Portal Divider */}
-          <div className="portal-step-5 mt-8 flex items-center gap-4 text-lg font-bold text-slate-700 sm:text-xl">
+          <div className="portal-step-5 mt-3.5 flex items-center gap-2.5 text-[11px] font-bold text-slate-700 sm:text-xs">
             <span className="h-px flex-1 bg-slate-300" aria-hidden="true" />
-            <span className="inline-flex items-center gap-2">
-              <ShieldCheck className="h-6 w-6 text-[#002d8a]" aria-hidden="true" />
+            <span className="inline-flex items-center gap-1">
+              <ShieldCheck className="h-3.5 w-3.5 text-[#002d8a]" aria-hidden="true" />
               <span>Secure Portal</span>
             </span>
             <span className="h-px flex-1 bg-slate-300" aria-hidden="true" />
           </div>
 
-          <div className="portal-step-5 mt-4 flex flex-col items-center gap-2.5 text-center">
-            <p className="text-base font-semibold text-slate-700 sm:text-xl">
+          <div className="portal-step-5 mt-2 flex flex-col items-center gap-1 text-center">
+            <p className="text-[10px] font-semibold text-slate-700 sm:text-[11px]">
               © 2027 Admoh Edu Consult. All rights reserved.
             </p>
-            <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+            <div className="flex flex-wrap items-center justify-center gap-x-3.5 gap-y-1">
               <button
                 type="button"
                 onClick={onViewHomepage}
-                className="text-lg font-bold text-slate-800 underline-offset-2 hover:text-[#002060] hover:underline sm:text-xl"
+                className="text-[11px] font-bold text-slate-800 underline-offset-2 hover:text-[#002060] hover:underline sm:text-xs"
               >
                 View homepage
               </button>
@@ -639,7 +639,7 @@ export function PortalEntryModal({
                 <button
                   type="button"
                   onClick={onOpenJobs}
-                  className="text-lg font-bold text-[#002d8a] underline-offset-2 hover:text-[#002060] hover:underline sm:text-xl"
+                  className="text-[11px] font-bold text-[#002d8a] underline-offset-2 hover:text-[#002060] hover:underline sm:text-xs"
                 >
                   Job Vacancies
                 </button>
